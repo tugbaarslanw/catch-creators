@@ -1146,115 +1146,186 @@
     /* =========================
        PROCESS
        ========================= */
-    .process-row {
+    .how-section h2 {
+      max-width: 980px;
+      margin: 0 auto 18px;
+      text-transform: none;
+    }
+
+    .how-section .section-subtitle {
+      max-width: 850px;
+      margin: 0 auto 52px;
+    }
+
+    .how-studio-flow {
       width: 100%;
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 22px;
-      margin: 58px auto 0;
+      grid-template-columns: 1.08fr .92fr;
+      gap: 28px;
+      margin: 0 auto;
+      align-items: stretch;
     }
 
-    .process-card {
-      min-height: 232px;
-      padding: 44px 18px 25px;
-      border-radius: var(--radius-lg);
-      color: var(--black);
-      background: var(--white);
-      border: 1px solid rgba(255, 255, 255, .20);
+    .flow-steps-panel {
+      min-height: 536px;
+      padding: 26px;
+      border-radius: 34px;
+      background: rgba(14, 16, 14, .78);
+      border: 1px solid rgba(255, 255, 255, .12);
       box-shadow: var(--shadow-hard);
-      position: relative;
+      display: grid;
+      gap: 14px;
+    }
+
+    .flow-step {
+      min-height: 96px;
+      padding: 20px 22px 20px 18px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, .055);
+      border: 1px solid rgba(255, 255, 255, .10);
+      display: grid;
+      grid-template-columns: 58px 1fr;
+      align-items: center;
+      gap: 18px;
+      text-align: left;
+      transition: .24s ease;
+    }
+
+    .flow-step:hover {
+      transform: translateY(-4px);
+      border-color: rgba(182, 255, 0, .36);
+      background: rgba(255, 255, 255, .075);
+    }
+
+    .flow-number {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: var(--lime);
+      color: var(--black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      font-weight: 900;
+      box-shadow: 0 0 0 5px rgba(182, 255, 0, .10), 0 16px 28px rgba(182, 255, 0, .14);
+    }
+
+    .flow-step h3 {
+      margin: 0 0 7px;
+      color: var(--white);
+      font-size: 19px;
+      line-height: 1.15;
+      letter-spacing: -.7px;
+      font-weight: 900;
+      text-align: left;
+    }
+
+    .flow-step p {
+      margin: 0;
+      max-width: 100%;
+      color: rgba(255, 255, 255, .70);
+      font-size: 14px;
+      line-height: 1.45;
+      font-weight: 800;
+      text-align: left;
+    }
+
+    .flow-highlight-card {
+      min-height: 536px;
+      padding: 30px;
+      border-radius: 34px;
+      color: var(--black);
+      background: var(--lime);
+      box-shadow: var(--shadow-hard), 0 0 42px rgba(182, 255, 0, .18);
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
-      text-align: center;
-      transition: .24s ease;
+      justify-content: space-between;
+      gap: 30px;
+      text-align: left;
+      position: relative;
       overflow: hidden;
+      isolation: isolate;
     }
 
-    .process-card:nth-child(1) { background: var(--lime); }
-    .process-card:nth-child(2) { background: var(--cyan); }
-    .process-card:nth-child(3) { background: var(--pink); }
-    .process-card:nth-child(4) { background: var(--orange); }
-    .process-card:nth-child(5) { background: var(--green); }
-
-    .process-card::after {
+    .flow-highlight-card::after {
       content: "";
       position: absolute;
-      width: 88px;
-      height: 88px;
-      right: -18px;
-      bottom: -22px;
+      width: 310px;
+      height: 310px;
+      right: -150px;
+      bottom: -150px;
       border-radius: 50%;
-      background: rgba(255,255,255,.22);
+      background: rgba(5, 5, 5, .08);
+      z-index: -1;
     }
 
-    .process-card:hover {
-      transform: translateY(-8px);
-    }
-
-    .process-number {
-      position: absolute;
-      top: -19px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 40px;
-      height: 40px;
+    .flow-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      height: 34px;
+      padding: 0 14px;
       border-radius: 999px;
-      background: var(--black);
-      color: var(--white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 15px;
-      font-weight: 900;
-      box-shadow: 0 0 0 5px rgba(255,255,255,.16), 0 18px 34px rgba(0,0,0,.28);
-    }
-
-    .process-icon {
-      width: 52px;
-      height: 52px;
       color: var(--black);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .process-icon svg {
-      width: 40px;
-      height: 40px;
-      stroke: currentColor;
-      stroke-width: 2;
-      fill: none;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .process-card h3 {
-      margin: 0 0 13px;
-      color: var(--black);
-      font-size: 16px;
-      line-height: 1.2;
-      letter-spacing: -.45px;
+      background: rgba(5, 5, 5, .08);
+      border: 1px solid rgba(5, 5, 5, .12);
+      font-size: 11px;
+      line-height: 1;
       font-weight: 900;
-      text-align: center;
-      position: relative;
-      z-index: 1;
+      text-transform: uppercase;
+      letter-spacing: .35px;
+      margin-bottom: 20px;
     }
 
-    .process-card p {
+    .flow-highlight-card h3 {
+      margin: 0 0 22px;
+      color: var(--black);
+      max-width: 610px;
+      font-size: clamp(42px, 4.1vw, 66px);
+      line-height: .92;
+      letter-spacing: -3.6px;
+      font-weight: 900;
+      text-align: left;
+    }
+
+    .flow-highlight-card p {
       margin: 0;
-      max-width: 166px;
-      color: rgba(5,5,5,.78);
-      font-size: 12.8px;
-      line-height: 1.52;
-      font-weight: 800;
-      text-align: center;
+      max-width: 560px;
+      color: rgba(5, 5, 5, .86);
+      font-size: clamp(16px, 1.4vw, 20px);
+      line-height: 1.42;
+      font-weight: 900;
+      text-align: left;
+    }
+
+    .flow-timeline {
+      display: grid;
+      gap: 11px;
       position: relative;
       z-index: 1;
+    }
+
+    .flow-timeline-row {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: rgba(5, 5, 5, .08);
+      border: 1px solid rgba(5, 5, 5, .10);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--black);
+      font-size: 13px;
+      line-height: 1.2;
+      font-weight: 900;
+    }
+
+    .flow-timeline-row span:last-child {
+      text-align: right;
     }
 
     /* =========================
@@ -2071,44 +2142,65 @@
   <section class="how-section" id="how-it-works">
     <div class="how-wrap">
       <div class="section-kicker">How It Works</div>
-      <h2>Simple process. Powerful results.</h2>
-      <p class="section-subtitle">Yaratıcı brief alınır, içerik hazırlanır, platforma uygun hale getirilir ve teslim/yayın süreci net şekilde yönetilir.</p>
+      <h2>A simple client flow with a premium studio engine behind it.</h2>
+      <p class="section-subtitle">Do not sell it as instant magic. Sell it as a managed creative system: fast, guided and handled for the client.</p>
 
-      <div class="process-row">
-        <article class="process-card">
-          <span class="process-number">1</span>
-          <div class="process-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M7 12h10"/><path d="M10 19h4"/></svg></div>
-          <h3>Choose a Service</h3>
-          <p>İhtiyacın olan creator paketini veya özel üretim alanını seç.</p>
-        </article>
+      <div class="how-studio-flow">
+        <div class="flow-steps-panel" aria-label="Catch Creators process steps">
+          <article class="flow-step">
+            <span class="flow-number">1</span>
+            <div>
+              <h3>Choose your pack</h3>
+              <p>GIFs, stickers, WhatsApp packs, TikTok effects, Snapchat lenses or creator brand assets.</p>
+            </div>
+          </article>
 
-        <article class="process-card">
-          <span class="process-number">2</span>
-          <div class="process-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 21h14"/></svg></div>
-          <h3>Upload Your Brief</h3>
-          <p>Marka rengi, hesap bilgisi, referans ve içerik hedefini paylaş.</p>
-        </article>
+          <article class="flow-step">
+            <span class="flow-number">2</span>
+            <div>
+              <h3>Upload your brief</h3>
+              <p>Creator photos, logo, brand colors, catchphrases, reference style and preferred platforms.</p>
+            </div>
+          </article>
 
-        <article class="process-card">
-          <span class="process-number">3</span>
-          <div class="process-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 16 3 3 11-11-3-3L5 16Z"/><path d="M4 4v4M2 6h4"/></svg></div>
-          <h3>We Create & Prepare</h3>
-          <p>AI destekli üretim ve tasarım süreci platform standardına göre hazırlanır.</p>
-        </article>
+          <article class="flow-step">
+            <span class="flow-number">3</span>
+            <div>
+              <h3>Preview &amp; approve</h3>
+              <p>The creator sees a polished preview before final export or submission preparation.</p>
+            </div>
+          </article>
 
-        <article class="process-card">
-          <span class="process-number">4</span>
-          <div class="process-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg></div>
-          <h3>We Submit / Deliver</h3>
-          <p>Dosyalar, bağlantılar veya yayınlanmaya hazır asset seti teslim edilir.</p>
-        </article>
+          <article class="flow-step">
+            <span class="flow-number">4</span>
+            <div>
+              <h3>We prepare for platforms</h3>
+              <p>Formats, naming, tags, usage notes and submission-ready assets are handled by the studio team.</p>
+            </div>
+          </article>
 
-        <article class="process-card">
-          <span class="process-number">5</span>
-          <div class="process-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.8 6.2L22 9l-5.3 4.7 1.6 7.3L12 17.2 5.7 21l1.6-7.3L2 9l7.2-.8L12 2Z"/></svg></div>
-          <h3>Get Discovered</h3>
-          <p>Creator içerikleri sosyal platformlarda daha enerjik ve görünür hale gelir.</p>
-        </article>
+          <article class="flow-step">
+            <span class="flow-number">5</span>
+            <div>
+              <h3>Delivered or submitted</h3>
+              <p>Final assets, usage links, packs or managed publishing status are delivered clearly.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="flow-highlight-card">
+          <div>
+            <span class="flow-label">Managed timeline</span>
+            <h3>1–5 business days from brief to launch-ready.</h3>
+            <p>Some platforms require review or approval. Catch Creators keeps the client experience clear with status updates instead of exposing technical backend steps.</p>
+          </div>
+
+          <div class="flow-timeline" aria-label="Estimated project timeline">
+            <div class="flow-timeline-row"><span>Day 1</span><span>Brief + creative direction</span></div>
+            <div class="flow-timeline-row"><span>Day 2–3</span><span>Design + preview</span></div>
+            <div class="flow-timeline-row"><span>Day 3–5</span><span>Export / prep / submit</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
