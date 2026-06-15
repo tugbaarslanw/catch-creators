@@ -543,7 +543,7 @@
     }
 
     .platform-button {
-      min-height: 178px;
+      min-height: 252px;
       padding: 22px 18px;
       border-radius: 30px;
       color: var(--black);
@@ -607,6 +607,46 @@
     }
 
     .platform-icon i { font-size: 31px; }
+
+    .platform-badge {
+      height: 29px;
+      padding: 0 12px;
+      border-radius: 999px;
+      color: currentColor;
+      background: rgba(255, 255, 255, .30);
+      border: 1px solid rgba(255, 255, 255, .32);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: .35px;
+      text-transform: uppercase;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 12px 22px rgba(0,0,0,.12);
+    }
+
+    .platform-title {
+      display: block;
+      color: currentColor;
+      font-size: 18px;
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: -.55px;
+    }
+
+    .platform-description {
+      display: block;
+      max-width: 170px;
+      color: rgba(5, 5, 5, .78);
+      font-size: 11.5px;
+      line-height: 1.45;
+      font-weight: 800;
+      letter-spacing: -.15px;
+      text-align: center;
+    }
+
+    .platform-button.youtube .platform-description { color: rgba(255, 255, 255, .84); }
 
     /* =========================
        SERVICES - SOLID COLOR BOXES
@@ -1411,14 +1451,14 @@
       }
 
       .platform-button {
-        min-height: 82px;
-        flex-direction: row;
-        justify-content: flex-start;
-        padding: 14px 18px;
-        border-radius: 999px;
+        min-height: auto;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 18px;
+        border-radius: 30px;
       }
 
-      .platform-button::before { border-radius: 999px; }
+      .platform-button::before { border-radius: 24px; }
       .platform-icon {
         width: 52px;
         height: 52px;
@@ -1426,6 +1466,7 @@
       }
 
       .platform-icon i { font-size: 25px; }
+      .platform-description { max-width: 270px; }
 
       .services-grid {
         grid-template-columns: 1fr;
@@ -1550,29 +1591,39 @@
   <section class="platforms-section" id="platforms">
     <div class="platforms-wrap">
       <div class="section-kicker">Supported Platforms</div>
-      <h2>built for the platforms where creators grow.</h2>
-      <p class="section-subtitle">Platform-ready creator assets: sosyalde daha eğlenceli, daha görünür ve daha paylaşılabilir içerikler.</p>
+      <h2>Built for the places where creators get shared</h2>
+      <p class="section-subtitle">Every platform has different formats, approval rules and visibility paths. Catch Creators packages the confusing part into a clear studio process.</p>
 
       <div class="platform-buttons">
         <a href="#services" class="platform-button instagram">
           <span class="platform-icon" aria-hidden="true"><i class="fa-brands fa-instagram"></i></span>
-          <span>Instagram</span>
+          <span class="platform-badge">GIF/Sticker</span>
+          <span class="platform-title">Instagram</span>
+          <span class="platform-description">Story-ready GIFs and stickers prepared with names, search tags and creator identity in mind.</span>
         </a>
         <a href="#services" class="platform-button tiktok">
           <span class="platform-icon" aria-hidden="true"><i class="fa-brands fa-tiktok"></i></span>
-          <span>TikTok</span>
+          <span class="platform-badge">AI/Reels</span>
+          <span class="platform-title">TikTok</span>
+          <span class="platform-description">Short-form visual assets and creator effects prepared for hooks, edits and shareable trend moments.</span>
         </a>
         <a href="#services" class="platform-button snapchat">
           <span class="platform-icon" aria-hidden="true"><i class="fa-brands fa-snapchat"></i></span>
-          <span>Snapchat</span>
+          <span class="platform-badge">AR Effects</span>
+          <span class="platform-title">Snapchat</span>
+          <span class="platform-description">Playful face filters and AR-style effects prepared around your look, mood and creator identity.</span>
         </a>
         <a href="#services" class="platform-button youtube">
           <span class="platform-icon" aria-hidden="true"><i class="fa-brands fa-youtube"></i></span>
-          <span>YouTube</span>
+          <span class="platform-badge">Shorts Kit</span>
+          <span class="platform-title">YouTube</span>
+          <span class="platform-description">Shorts-ready visuals, stickers and identity assets prepared for creator moments and channel recognition.</span>
         </a>
         <a href="#services" class="platform-button whatsapp">
           <span class="platform-icon" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span>
-          <span>WhatsApp</span>
+          <span class="platform-badge">Sticker Pack</span>
+          <span class="platform-title">WhatsApp</span>
+          <span class="platform-description">Personal sticker packs and branded visual replies prepared for chats, communities and fan sharing.</span>
         </a>
       </div>
     </div>
