@@ -512,7 +512,7 @@ sup.reg{font-size:.62em;font-weight:400;vertical-align:.45em;line-height:0;margi
 /* ---------- Floating tab bar ---------- */
 .tabbar{position:fixed;z-index:55;left:0;right:0;bottom:0;padding:0 max(12px,env(safe-area-inset-right,0px)) calc(10px + var(--safe-b)) max(12px,env(safe-area-inset-left,0px));pointer-events:none;-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0);-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:padding-bottom .25s var(--ease)}
 .tb-inner{display:flex;gap:10px;margin:0 auto;transform-origin:50% 50%;-webkit-transform:scale(1);transform:scale(1);transition:transform .25s var(--ease),opacity .25s var(--ease),visibility .25s;will-change:transform}
-.tabbar.is-compact .tb-inner{-webkit-transform:scale(.85);transform:scale(.85)}
+.tabbar.is-compact .tb-inner{-webkit-transform:scale(.92);transform:scale(.92)}
 .tabbar.is-hidden .tb-inner{opacity:0;visibility:hidden}
 .tabbar.is-hidden .tb-pill,.tabbar.is-hidden .tb-book{pointer-events:none}
 .tb-pill,.tb-book{pointer-events:auto}
@@ -942,7 +942,7 @@ document.getElementById('shareBtn').addEventListener('click',function(){var url=
   window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);update();
 })();
 
-/* Bottom navigation: pinned to the bottom edge; 85% while scrolling down, full size when scrolling up.
+/* Bottom navigation: pinned to the bottom edge; 92% while scrolling down, full size when scrolling up.
    Hidden while typing (on-screen keyboard) or pinch-zoomed, read from the Visual Viewport. */
 (function(){var bar=document.querySelector('.tabbar');if(!bar)return;
   var vv=window.visualViewport,lastY=Math.max(0,window.pageYOffset),ticking=false;
